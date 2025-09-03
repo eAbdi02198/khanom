@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/khanom/static/css/main.98df0d47.css",
+    "main.js": "/khanom/static/js/main.09e26dfd.js",
+    "static/media/Vazir.woff": "/khanom/static/media/Vazir.a30b9598c58099f1584c.woff",
+    "static/media/Vazir.woff2": "/khanom/static/media/Vazir.0236d12799f12ebefd2d.woff2",
+    "static/media/slick.svg": "/khanom/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/khanom/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/khanom/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/khanom/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/khanom/index.html",
+    "main.98df0d47.css.map": "/khanom/static/css/main.98df0d47.css.map",
+    "main.09e26dfd.js.map": "/khanom/static/js/main.09e26dfd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.98df0d47.css",
+    "static/js/main.09e26dfd.js"
+  ]
+}
