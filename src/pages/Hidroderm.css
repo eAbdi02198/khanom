@@ -1,0 +1,26 @@
+.hidroderm-page {
+    width: 100%;
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* عکس‌ها وقتی کم می‌آیند به خط بعدی بروند */
+  }
+  
+  .hidroderm-page img {
+    width: calc(40% - 10px); /* دو عکس در هر ردیف */
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    object-fit: contain;
+  }
+  
+  .hidroderm-page img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(219, 39, 119, 0.5); /* رنگ سایت خانومی */
+  }
+  

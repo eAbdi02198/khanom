@@ -1,0 +1,23 @@
+.game-one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;       /* وسط عمودی و افقی */
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* بک‌گراند گرادیانی شیک */
+    padding: 20px;
+  }
+  
+  .game-one-img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+  }
+  
+  .game-one-img:hover {
+    transform: scale(1.08) rotate(-1deg); /* بزرگ‌تر + کمی چرخش */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  }
+  

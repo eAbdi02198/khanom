@@ -1,0 +1,15 @@
+.products-page-wrapper {
+    padding: 20px;
+    background: #f0faf5; /* سبز خیلی روشن */
+    min-height: 100vh;
+    direction: rtl;
+  }
+  
+  .page-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #2e7d32; /* سبز تیره‌تر */
+    font-weight: bold;
+  }
+  

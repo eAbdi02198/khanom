@@ -1,0 +1,84 @@
+/* Login.css */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f5f5;
+    font-family: 'Vazir', sans-serif;
+  }
+  
+  .login-page form {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .logo-form img {
+    width: 120px;
+    margin-bottom: 20px;
+  }
+  
+  .login-page h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #333;
+    text-align: center;
+  }
+  
+  .login-page p {
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .login-page input[type="tell"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+  }
+  
+  .login-page input[type="tell"]:focus {
+    border-color: #ff4081; /* رنگ برند خانومی */
+    outline: none;
+  }
+  
+  .login-page button {
+    width: 100%;
+    padding: 12px;
+    background: #ff4081; /* رنگ برند خانومی */
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .login-page button:hover {
+    background: #e73370;
+  }
+  
+  .login-page span {
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    margin-top: 15px;
+  }
+  .ok{
+    background-color: #ff4081;
+    pointer-events: auto;
+}
+.not{
+    background-color: #ccc !important;
+    pointer-events: none;
+}

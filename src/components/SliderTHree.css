@@ -1,0 +1,18 @@
+.slider-three {
+    margin: 40px 0;
+  }
+  
+  .slider-three-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .slider-three-card img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+  }
+  

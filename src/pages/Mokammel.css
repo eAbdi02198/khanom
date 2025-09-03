@@ -1,0 +1,29 @@
+.mokammel-page {
+    display: flex;
+    justify-content: center; /* مرکز چین افقی */
+    align-items: center;     /* مرکز چین عمودی */
+    padding: 50px 0;
+    background-color: #f8f9fa; /* رنگ پس‌زمینه ملایم */
+}
+
+.mokammel-page-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* فاصله بین تصاویر */
+    flex-wrap: wrap; /* ریسپانسیو: اگر صفحه کوچک شد، تصاویر به خط بعدی می‌روند */
+}
+
+.mokammel-page-container img {
+    width: 220px;   /* اندازه ثابت تصاویر */
+    height: 220px;
+    object-fit: cover; /* حفظ نسبت تصویر و پر کردن دایره */
+    border-radius: 15px; /* گوشه‌های گرد */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* سایه ملایم */
+    transition: transform 0.3s, box-shadow 0.3s; /* افکت حرکت */
+    cursor: pointer;
+}
+
+.mokammel-page-container img:hover {
+    transform: translateY(-10px) scale(1.05); /* بالا آمدن و کمی بزرگ شدن */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25); /* سایه قوی‌تر */
+}

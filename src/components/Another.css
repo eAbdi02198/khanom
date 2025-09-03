@@ -1,0 +1,26 @@
+
+
+
+.another-page .circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ccc;
+}
+
+.another-page .circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.another-page .circle-name {
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    max-width: 100px; /* جلوگیری از طول زیاد متن */
+}

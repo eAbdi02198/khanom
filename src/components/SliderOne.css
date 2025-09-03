@@ -1,0 +1,49 @@
+.slider-one {
+    width: 90%;              /* کمی فاصله از طرفین */
+    max-width: 1200px;       /* حداکثر عرض */
+    margin: 40px auto;       /* وسط‌چین کردن */
+    padding: 20px 0;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  .slider-one img {
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
+    -moz-transition: transform 0.3s ease, box-shadow 0.3s ease;
+    -ms-transition: transform 0.3s ease, box-shadow 0.3s ease;
+    -o-transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+  
+  .slider-one img:hover {
+    transform: scale(1.05);   /* کمی بزرگ بشه */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* دکمه‌های ناوبری Swiper */
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: #444;              /* رنگ فلش‌ها */
+    transition: color 0.3s ease;
+  }
+  
+  .swiper-button-next:hover,
+  .swiper-button-prev:hover {
+    color: #007bff;           /* روی هاور آبی شن */
+  }
+  
+  /* نقطه‌های Pagination */
+  .swiper-pagination-bullet {
+    background: #ccc;         /* رنگ خاموش */
+    opacity: 1;
+  }
+  
+  .swiper-pagination-bullet-active {
+    background: #007bff;      /* رنگ فعال */
+  }
+  

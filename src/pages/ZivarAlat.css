@@ -1,0 +1,31 @@
+.zivar-page {
+    width: 100%;
+    height: 60vh;
+
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  .zivar-page-container{
+    width: 600px;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .zivar-page img {
+    width: calc(50% - 10px);
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .zivar-page img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(219, 39, 119, 0.5); /* رنگ سایت خانومی */
+  }
+  

@@ -1,0 +1,28 @@
+.slide-page {
+    display: flex;
+    justify-content: center; /* مرکز چین افقی */
+    padding: 40px 0;
+}
+
+.slide-container {
+    display: flex;
+    flex-direction: column; /* تصاویر زیر هم */
+    gap: 20px;              /* فاصله بین تصاویر */
+    width: 100%;
+    max-width: 800px;       /* حداکثر عرض */
+}
+
+.slide-container img {
+    width: 100%;             /* تمام عرض ظرف */
+    height: 350px;           /* ارتفاع ثابت */
+    object-fit: contain;       /* پر کردن تصویر با حفظ نسبت */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.slide-container img:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}

@@ -1,0 +1,13 @@
+/* Porforosh.css */
+.porforosh-page .carousel-control-prev-icon,
+.porforosh-page .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5); /* رنگ پس‌زمینه نیمه شفاف */
+    border-radius: 50%; /* گرد کردن دکمه */
+    width: 40px;
+    height: 40px;
+}
+
+.porforosh-page .carousel-control-prev,
+.porforosh-page .carousel-control-next {
+    width: 50px; /* بزرگ‌تر کردن دکمه‌ها */
+}

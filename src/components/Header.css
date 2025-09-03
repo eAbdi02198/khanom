@@ -1,0 +1,101 @@
+.header-container {
+  width: 100%;
+  text-align: center;
+}
+
+.header-img {
+  width: 100%;
+  height: 60px !important; /* ارتفاع تصویر روی صفحه بزرگ */
+  object-fit: contain; /* تصویر رو بدون تغییر نسبت مناسب پر می‌کنه */
+}
+
+/* Media Query برای صفحه کوچک */
+@media (max-width: 768px) {
+  .header-img {
+    height: 40px;  /* ارتفاع تصویر کمتر روی موبایل */
+    width: 100%;
+  }
+}
+
+/* Navbar */
+.my-navbar {
+  padding: 10px 0;
+  background-color: #fff;
+}
+
+/* سمت راست: لوگو */
+.my-navbar-img img {
+  height: 40px;
+}
+
+/* سرچ */
+.my-navbar-search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  border: 0.8px solid #ccc; /* نازک‌تر */
+  border-radius: 6px;
+  padding: 5px;
+  position: relative;
+}
+
+.my-navbar-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px 40px 8px 10px; /* فاصله بین آیکون و متن */
+  color: #555;
+}
+
+.my-navbar-search input::placeholder {
+  color: #aaa;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px; /* کمی بزرگ‌تر */
+  color: gray;
+}
+
+/* سمت چپ: آدمک + سبد خرید */
+.icons-left .header-icon {
+  font-size: 32px; /* بزرگ‌تر از قبل */
+  color: black;
+  cursor: pointer;
+}
+
+/* Media Queries برای موبایل */
+@media (max-width: 768px) {
+  .my-navbar-search input {
+    padding: 6px 35px 6px 10px;
+  }
+
+  .search-icon {
+    font-size: 20px;
+  }
+
+  .icons-left .header-icon {
+    font-size: 28px;
+  }
+}
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #ff1744; /* قرمز شبیه خانومی */
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  border: 2px solid #fff; /* مرز سفید مثل استایل مدرن */
+}

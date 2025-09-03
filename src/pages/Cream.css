@@ -1,0 +1,116 @@
+/* صفحه محصولات عمومی (کرم، رژ لب، کرم پودر، خط چشم و ...) */
+.products-page-wrapper {
+    padding: 20px;
+    background: #fafafa;
+    min-height: 100vh;
+    direction: rtl; /* برای فارسی */
+  }
+  
+  .page-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  /* شبکه محصولات */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  
+  /* کارت محصول */
+  .product-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+  }
+  
+  /* اطلاعات محصول */
+  .product-card h3 {
+    font-size: 1.1rem;
+    margin: 12px 0 6px;
+    color: #444;
+  }
+  
+  .product-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+  }
+  
+  /* دکمه خرید */
+  .add-to-basket-btn {
+    background: linear-gradient(135deg, #ff8a65, #ff7043);
+    color: #fff;
+    border: none;
+    border-radius: 0 0 12px 12px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  
+  .add-to-basket-btn:hover {
+    background: linear-gradient(135deg, #ff7043, #f4511e);
+  }
+  
+  /* ریسپانسیو */
+  @media (max-width: 768px) {
+    .page-title {
+      font-size: 1.5rem;
+    }
+  
+    .products-grid {
+      gap: 15px;
+    }
+  
+    .product-card img {
+      height: 160px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .page-title {
+      font-size: 1.2rem;
+    }
+  
+    .products-grid {
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 12px;
+    }
+  
+    .product-card h3 {
+      font-size: 1rem;
+    }
+  
+    .product-card p {
+      font-size: 0.8rem;
+    }
+  
+    .add-to-basket-btn {
+      font-size: 0.85rem;
+      padding: 8px;
+    }
+  }
+  

@@ -1,0 +1,54 @@
+/* Ardene.css */
+.ardene-page {
+    background-color: #fdfdfd;
+    font-family: "Vazir", sans-serif;
+    padding-bottom: 50px;
+  }
+  
+  
+  /* کانتینر کارت‌ها */
+  .ardene-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 10px;
+  }
+  
+  /* کارت‌ها */
+  .ardene-container > * {
+    flex: 1 1 250px;
+    max-width: 300px;
+    border: 1px solid #ffd1dc;
+    border-radius: 15px;
+    padding: 15px;
+    background: #fff0f5; /* پس‌زمینه ملایم صورتی */
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .ardene-container > *:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255,100,130,0.3);
+  }
+  
+  /* استایل متن وقتی محصول پیدا نشد */
+  .ardene-container p {
+    font-size: 18px;
+    color: #555;
+    text-align: center;
+    width: 100%;
+  }
+  
+  /* ریسپانسیو */
+  @media (max-width: 768px) {
+    .ardene-container > * {
+      flex: 1 1 45%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .ardene-container > * {
+      flex: 1 1 90%;
+    }
+  }
+  

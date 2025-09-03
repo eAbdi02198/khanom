@@ -1,0 +1,37 @@
+.garnier-page-wrapper {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+/* Grid ریسپانسیو محصولات */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* موبایل */
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 1.4rem;
+    }
+    .products-grid {
+        gap: 15px;
+    }
+}
